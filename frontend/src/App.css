@@ -1,0 +1,297 @@
+
+/* Configuração geral */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #111111;
+  color: #ffffff;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+/* Estrutura principal */
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Menu lateral */
+.menu {
+  width: 250px;
+  min-height: 100vh;
+  background-color: #181818;
+  padding: 30px 20px;
+  border-right: 1px solid #292929;
+}
+
+.menu h1 {
+  color: #d4af37;
+  font-size: 26px;
+  margin-bottom: 45px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.menu nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.menu nav a {
+  color: #b5b5b5;
+  text-decoration: none;
+  padding: 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.menu nav a:hover {
+  background-color: #292929;
+  color: #d4af37;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Conteúdo principal */
+.conteudo {
+  flex: 1;
+  padding: 40px;
+  min-width: 0;
+}
+
+.conteudo header {
+  margin-bottom: 35px;
+}
+
+.conteudo header h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.conteudo header p {
+  color: #999999;
+}
+
+/* Cards do Dashboard */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background-color: #1c1c1c;
+  border: 1px solid #303030;
+  border-radius: 12px;
+  padding: 25px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  border-color: #d4af37;
+  transform: translateY(-3px);
+}
+
+.card h3 {
+  color: #aaaaaa;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.card p {
+  font-size: 30px;
+  font-weight: bold;
+  color: #d4af37;
+}
+
+/* Área de clientes */
+.clientes {
+  background-color: #181818;
+  border: 1px solid #303030;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.clientes > div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.clientes h2 {
+  font-size: 21px;
+}
+
+/* Botões */
+button {
+  background-color: #d4af37;
+  color: #111111;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #f0cc55;
+  transform: translateY(-2px);
+}
+
+/* Formulário */
+.clientes form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.clientes input {
+  flex: 1;
+  min-width: 180px;
+  background-color: #252525;
+  color: #ffffff;
+  border: 1px solid #383838;
+  padding: 13px;
+  border-radius: 7px;
+  outline: none;
+}
+
+.clientes input:focus {
+  border-color: #d4af37;
+}
+
+.clientes input::placeholder {
+  color: #888888;
+}
+
+/* Lista de clientes */
+.lista-clientes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.lista-clientes > p {
+  color: #888888;
+}
+
+.lista-clientes .card {
+  padding: 20px;
+}
+
+.lista-clientes .card h3 {
+  color: #d4af37;
+  font-size: 17px;
+}
+
+.lista-clientes .card p {
+  color: #aaaaaa;
+  font-size: 14px;
+  font-weight: normal;
+  margin-top: 8px;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .menu {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .menu h1 {
+    margin-bottom: 20px;
+  }
+
+  .menu nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .menu nav a {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .conteudo {
+    padding: 20px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .clientes > div:first-child {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .clientes form {
+    flex-direction: column;
+  }
+
+  .clientes input {
+    width: 100%;
+  }
+}
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.conteudo header h2,
+.clientes h2 {
+  color: #ffffff;
+}
+
+/* Botões de gerenciamento de clientes */
+
+.acoes-cliente {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.acoes-cliente button {
+  padding: 9px 15px;
+  font-size: 13px;
+}
+
+.botao-editar {
+  background-color: #d4af37;
+  color: #111111;
+}
+
+.botao-excluir {
+  background-color: #922f2f;
+  color: #ffffff;
+}
+
+.botao-excluir:hover {
+  background-color: #bd3939;
+}
