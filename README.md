@@ -2,7 +2,7 @@
 
 > 🚧 **Status do Projeto:** Em andamento — front-end iniciado, **ainda sem back-end e sem banco de dados** (os dados hoje ficam apenas no `localStorage` do navegador).
 
-Sistema web para gerenciamento de barbearias, clientes, barbeiros e agendamentos, em desenvolvimento durante o curso **OneBitCode**.
+Sistema web para gerenciamento de barbearias, clientes, barbeiros e agendamento
 
 ## 📖 Sobre o progresso atual
 
