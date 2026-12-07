@@ -2,7 +2,7 @@
 
 > 🚧 **Status do Projeto:** Em andamento — front-end iniciado, **ainda sem back-end e sem banco de dados** (os dados hoje ficam apenas no `localStorage` do navegador).
 
-Sistema web para gerenciamento de barbearias, clientes, barbeiros e agendamento
+O BarberPro é um sistema desenvolvido para facilitar o gerenciamento de agendamentos em barbearias, proporcionando praticidade tanto para os clientes quanto para os profissionais. A plataforma permite que os clientes visualizem os horários disponíveis, escolham seus serviços, selecionem o barbeiro de sua preferência e realizem agendamentos de forma rápida e intuitiva.
 
 ## 📖 Sobre o progresso atual
 
